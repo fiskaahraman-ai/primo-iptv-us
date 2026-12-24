@@ -49,3 +49,6 @@ K) Mood: evening lamp: espresso, copper, cream, Playfair Display + Karla.
 L) Snippet flavour: keyword + plain hook + brand last in parentheses; no colon, no bar.
 M) Formats: step lists with minutes, fix matrices, checklists, comparison tables, worksheets, short FAQs. Home order: hero -> First-night planner -> plans -> devices -> channels groups -> first 15 minutes timeline -> primo tv 4k note -> FAQ -> guides -> CTA. Intro style: a clock-time scene or a "first move" sentence.
 N) Hero: B video, split, framed panel with caption chip, fireplace corner loop.
+
+## Deploy (2026-12-24)
+Deployed by file upload: `node scripts/vercel-deploy.mjs primo-iptv-us --files` (the Vercel GitHub link is missing). For updates: rebuild, run the gates, commit and push here, then `node scripts/vercel-deploy.mjs primo-iptv-us --files --redeploy`. A git push alone does not deploy.
