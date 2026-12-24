@@ -89,7 +89,7 @@ export const images = [
   { name: 'speed-wifi-vs-cable-bars', w: 1200, h: 630, photo: 'assets/source/speed-wifi-vs-cable-bars.jpg', alt: 'Ethernet cables plugged into a network switch, the steadiest way to connect' },
   { name: 'week-one-day-by-day-plan', w: 1200, h: 630, photo: 'assets/source/week-one-day-by-day-plan.jpg', alt: 'An IPTV first week checklist: a notebook with ticked tasks and a DONE sticky note' },
   G('week-one-refund-window-clock', 'bars', 'The 5-day refund window against the seven days of the checklist', { title: 'Hard tests go inside the window', bars: [['Days 1 to 5', 0.71, 'refund window'], ['Days 6 and 7', 0.29, 'decide']] }),
-  { name: 'week-one-evening-test-card', w: 1200, h: 630, photo: 'assets/source/week-one-evening-test-card.jpg', alt: 'A couple on a sofa watching TV on a busy evening in a brick living room' },
+  { name: 'week-one-evening-test-card', w: 1200, h: 630, photo: 'assets/source/week-one-evening-test-card.jpg', alt: 'A family relaxing together on a pink sofa while the evening TV plays' },
   { name: 'week-one-guide-and-vod-check', w: 1200, h: 630, photo: 'assets/source/week-one-guide-and-vod-check.jpg', alt: 'A thumb on the TV Guide button of a white remote during the first week' },
   G('week-one-keep-or-cancel-card', 'rows', 'Keep, extend or ask for a refund depending on what the first week showed', { title: 'Day seven: decide', rows: [['All passed', 'keep, maybe extend'], ['Support fixed a fault', 'keep'], ['Fault not fixed in 5 days', 'ask for the refund'], ['Your Wi-Fi', 'fix it, then keep']] }),
 ];
